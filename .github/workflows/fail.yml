@@ -1,0 +1,8 @@
+name: Intentional Failure
+on: [push, workflow_dispatch]
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Installing dependencies..."
+      - run: exit 1
