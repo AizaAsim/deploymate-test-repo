@@ -7,4 +7,4 @@ jobs:
       - name: TypeScript compile failure
         run: |
           echo 'const x: number = "string";' > bad.ts
-          npx --yes typescript@5.7.3 --strict bad.ts
+          npx --yes -p typescript@5.7.3 tsc --strict bad.ts
