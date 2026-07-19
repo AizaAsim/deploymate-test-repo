@@ -7,3 +7,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm install -g typescript
       - run: echo 'const x: number = "string";' > bad.ts && tsc bad.ts
+
